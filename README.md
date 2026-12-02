@@ -24,3 +24,14 @@ Restaurant managers need to understand sales performance, customer purchasing be
 | GitHub | Project documentation and version control |
 
 
+# Dashboard
+To be added upon completion.
+
+# Key Findings
+To be documented following analysis.
+
+# Business Recommendations
+To be developed based on analytical findings.
+
+# Project Status
+Currently in development.
