@@ -35,3 +35,8 @@ To be developed based on analytical findings.
 
 # Project Status
 Currently in development.
+
+# Dataset source: Maven Analytics — Restaurant Orders
+Original publisher: Maven Analytics
+Licence: GPL-3.0
+Source:  ⁠Restaurant Orders Dataset
