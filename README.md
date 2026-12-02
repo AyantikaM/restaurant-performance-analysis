@@ -13,5 +13,14 @@ Restaurant managers need to understand sales performance, customer purchasing be
 * Develop actionable business recommendations
 * Explore opportunities for automated reporting
 
-\|:**Tool** \|:**Application** \|
-\|:Microsoft Excel \|:Data cleaning and exploratory analysis
+### Tools & Technologies
+| **Tool** | **Application** |
+| :---  | :--- |
+| Microsoft Excel | Data cleaning and exploratory analysis |
+| SQL | Data extraction and business analysis |
+| Tableau | Interactive dashboard development |
+| Python | Reporting automation |
+| Generative AI | Exploration of AI-assisted reporting |
+| GitHub | Project documentation and version control |
+
+
