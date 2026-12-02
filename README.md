@@ -12,3 +12,6 @@ Restaurant managers need to understand sales performance, customer purchasing be
 * Seek operational improvement opportunities
 * Develop actionable business recommendations
 * Explore opportunities for automated reporting
+
+\|:**Tool** \|:**Application** \|
+\|:Microsoft Excel \|:Data cleaning and exploratory analysis
